@@ -1,0 +1,47 @@
+$backgrounds: (
+  primary-brown: #221812,
+  primary-yellow: #FEF101,
+  yellow-hover: #FFF65C,
+  yellow-100: #FFF8B0,
+  yellow-50: #FFFCD9,
+  yellow-row-hover: #FFFDE8,
+  page: #F5EFE6,
+  card: #FFFDF9,
+  subtle: #FAF5EE,
+  neutral: #EDE4D8,
+  sidebar-user: #2F231C
+);
+
+$borders: (
+  yellow: #CDBF00,
+  card: #E6DBCC,
+  button: #D8CABB,
+  input: #CDBFB2,
+  sidebar-user: #4A3A30
+);
+
+$texts: (
+  primary: #221812,
+  secondary: #4A3C33,
+  label: #5A4A40,
+  muted: #6B5A4E,
+  sidebar-item: #E9DFD3,
+  sidebar-title: #F3EBDF,
+  sidebar-muted: #BBA999
+);
+
+$danger: (
+  base: #B23A2B,
+  hover: #96301F,
+  text: #8F2F22,
+  bg: #FBE7E2,
+  border: #EBB9AE,
+  note: #FFF3EF
+);
+
+$status: (
+  waiting:    (strong: #F2A900, text: #7A5200, bg: #FFF1CC),
+  production: (strong: #2F6FD0, text: #1B4F9C, bg: #E6EFFC),
+  ready:      (strong: #1F9255, text: #146B3F, bg: #E3F4EA),
+  delivered:  (strong: #9A8B80, text: #4A3C33, bg: #EDE4D8)
+);

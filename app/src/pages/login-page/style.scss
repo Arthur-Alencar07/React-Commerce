@@ -1,0 +1,7 @@
+@use "../../includes/variables" as *;
+
+div {
+    width: 300px;
+    height: 100vh;
+    background-color: map-get($borders, test);
+}
