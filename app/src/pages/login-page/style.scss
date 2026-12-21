@@ -1,7 +1,65 @@
 @use "../../includes/variables" as *;
 
-div {
-    width: 300px;
-    height: 100vh;
-    background-color: map-get($borders, test);
+.loginpage {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    min-height: 100vh;
+    background-color: map-get($backgrounds, primary-brown);
+    justify-content: center;
+    align-items: center;
+
+    .modal-login {
+        display: flex;
+        flex-direction: column;
+        width: 400px;
+        height: 350px;
+        background-color: map-get($backgrounds, sidebar-user );
+        border-radius: 5px;
+        border: 1px solid map-get($borders, yellow);
+        position: relative;
+        align-items: center;
+        justify-content: center;
+        gap: 17px;
+        padding-top: 80px;
+        
+        img {
+            border-radius: 100%;
+            height: 200px;
+            position: absolute;
+            top: -100px;
+            border: 1px solid map-get($borders, yellow);
+        }
+
+        h2 {
+            font: 20px "Bebas Neue";
+            color: #fff;
+        }
+
+        input {
+            width: 250px;
+            height: 30px;
+            border-radius: 3px;
+            border: none;
+            outline: none;
+            font: 18px "Bebas Neue";
+            padding: 0px 5px;
+        }
+
+        button {
+            width: 100px;
+            height: 38px;
+            background-color: transparent;
+            border: 1px solid map-get($borders, yellow);
+            border-radius: 5px;
+            color: #fff;
+            font: 20px "Bebas Neue";
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            border-color: #fff;
+        }
+    }
 }
