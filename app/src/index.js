@@ -5,6 +5,7 @@ import "./index.scss";
 import {BrowserRouter, Routes, Route} from "react-router-dom";
 
 import LoginPage from './pages/login-page';
+import Dashboard from './pages/dashboard';
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
@@ -13,6 +14,7 @@ root.render(
     <BrowserRouter>
       <Routes>
         <Route path='/' element={<LoginPage/>} />
+        <Route path='/dashboard' element={<Dashboard/>} />
       </Routes>
     </BrowserRouter>
   </React.StrictMode>

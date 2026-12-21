@@ -1,0 +1,8 @@
+@use "../../includes/variables" as *;
+
+.dashboard {
+    display: flex;
+    flex: row;
+    width: 100vw;
+    min-height: 100vh;
+}
